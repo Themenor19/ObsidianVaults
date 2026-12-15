@@ -1,12 +1,8 @@
 This will be where all of the scripts will be linked
 
 # To-do
- - [x] Create enemy ai
- - [x] Create health bar
- - [x] Finish Inventory screen
- - [x] Add saving for player inventory
- - [ ] Create Detection Manager for enemies
- - [ ] Create sub viewport containers for game view
+- [[0.6.0.0 things to do]]
+- 
 
 # Game Overview
 - Check out [[Gameplay loop | this ]] for the main gameplay loop

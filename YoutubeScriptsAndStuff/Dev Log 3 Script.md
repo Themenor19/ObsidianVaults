@@ -9,7 +9,6 @@ Another thing that you can see is that I've started making a couple new tile set
 ## Inventory
 The next thing that I want to show you is the inventory and hotbar that I've made. As you can see, I have made an inventory to house all of the new items that have been made. Such as seeds and spells. Both the items and the inventory are stored as resources for the default version. For instance, here you can see the fire spell's resource, and here you can see the player inventory. The exact inventory for the player isn't stored in a resource, only the base of what it should look like slot wise. That does bring me to my next point though.
 
-
 ## Editor Side note
 Hey, future Themenor here. I forgot to mention that the Inventory resources aren't meant for storing the item resources longterm. They are merely meant to store the items while the game is running as well as act as a template for how many slots the inventory has and what items the slots can hold. I'll talk more about where the items are saved in the next section.
 
