@@ -81,12 +81,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ChangeLogs/0.6.0.0.md",
+                "file": "ChangeLogs/0.6.0.0 things to do.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "0.6.0.0"
+              "title": "0.6.0.0 things to do"
             }
           }
         ],
@@ -268,9 +268,9 @@
   },
   "active": "8513de76d792292b",
   "lastOpenFiles": [
+    "Welcome.md",
     "ChangeLogs/0.6.0.0 things to do.md",
     "ChangeLogs/0.6.0.0.md",
-    "Welcome.md",
     "ChangeLogs/0.5.0.0.md",
     "Back end ideas.md",
     "Dev Log 3 Script.md",
