@@ -1,8 +1,7 @@
 This will be where all of the scripts will be linked
 
 # To-do
-- [[0.6.0.0 things to do]]
-- 
+- [[0.6.0.0 things to do]] 
 
 # Game Overview
 - Check out [[Gameplay loop | this ]] for the main gameplay loop
